@@ -1,0 +1,42 @@
+This page has a record of the highest scores reached at **Diddi and the bugs**.
+
+| User             | Score | Date       |
+|------------------|-------|------------|
+| @DiddiLeija      | 7750  | 01/05/2022 |
+| @masarapmabuhay  | 7100  | 01/03/2022 |
+| @HarshNarayanJha | 6970  | 28/12/2021 |
+
+## Score details
+
+### [@DiddiLeija](https://github.com/DiddiLeija): 7750 (01/05/2022)
+
+<img width=500 name="@DiddiLeija's score" src="https://github.com/DiddiLeija/DiddiLeija/blob/main/diddi-and-the-bugs-score.png"></img>
+
+> I have to say something: that was just a strange miracle. I had to spend like... 20 minutes to reach that score, and that was a bit boring. All the scores up to 6000 are just excellent.
+>
+> ~ @DiddiLeija
+
+### [@masarapmabuhay](https://github.com/masarapmabuhay): 7100 (01/03/2022)
+
+<img width=500 name="@masarapmabuhay's score" src="https://img.itch.zone/aW1nLzc3OTc0MDQuanBn/original/Yghhif.jpg"></img>
+
+> SCORE: 7100
+>
+> Elapsed Time (Installation to Finish): 6mins
+>
+> [...]
+>
+> 1) technique used: Move Ship Vertically from TOP to BOTTOM and BOTTOM to TOP, while FIRING beams
+>
+> --> When remaining Enemy Bugs reached 30 (approximate count), no need to reach TOP and BOTTOM due to increased number and speed of Enemy Bugs;
+> --> Set EVASION to be priority, instead of reaching TOP and BOTTOM; Continue FIRING beams
+>
+> ~ @masarapmabuhay
+
+### [@HarshNarayanJha](https://github.com/HarshNarayanJha): 6970 (28/12/2021)
+
+<img width=500 name="@HarshNarayanJha's score" src="https://img.itch.zone/aW1nLzc3NjA0ODEucG5n/original/XudXjM.png"></img>
+
+> After 6970, I tried again and again but was not able to go any higher.
+>
+> ~ @HarshNarayanJha
