@@ -1,4 +1,4 @@
-This page has a record of the highest scores reached at **Diddi and the bugs**.
+This page has a record of the highest scores reached at **Diddi and the bugs**. The scores are sorted from higher to lower.
 
 | User             | Score | Date       |
 |------------------|-------|------------|
