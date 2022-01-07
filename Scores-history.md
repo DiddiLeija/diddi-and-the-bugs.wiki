@@ -1,4 +1,6 @@
-This page has a record of the highest scores reached at **Diddi and the bugs**. The scores are sorted from higher to lower.
+This page has a record of the highest scores reached at **Diddi and the bugs**. The scores are sorted from higher to lower, and separated according to the version of Diddi and the Bugs.
+
+## Version 1.x
 
 | User             | Score | Date       |
 |------------------|-------|------------|
@@ -6,9 +8,9 @@ This page has a record of the highest scores reached at **Diddi and the bugs**. 
 | @masarapmabuhay  | 7100  | 01/03/2022 |
 | @HarshNarayanJha | 6970  | 28/12/2021 |
 
-## Score details
+### Score details
 
-### [@DiddiLeija](https://github.com/DiddiLeija): 7750 (01/05/2022)
+#### [@DiddiLeija](https://github.com/DiddiLeija): 7750 (01/05/2022)
 
 <img width=500 name="@DiddiLeija's score" src="https://github.com/DiddiLeija/DiddiLeija/blob/main/diddi-and-the-bugs-score.png"></img>
 
@@ -16,7 +18,7 @@ This page has a record of the highest scores reached at **Diddi and the bugs**. 
 >
 > ~ @DiddiLeija
 
-### [@masarapmabuhay](https://github.com/masarapmabuhay): 7100 (01/03/2022)
+#### [@masarapmabuhay](https://github.com/masarapmabuhay): 7100 (01/03/2022)
 
 <img width=500 name="@masarapmabuhay's score" src="https://img.itch.zone/aW1nLzc3OTc0MDQuanBn/original/Yghhif.jpg"></img>
 
@@ -33,7 +35,7 @@ This page has a record of the highest scores reached at **Diddi and the bugs**. 
 >
 > ~ @masarapmabuhay
 
-### [@HarshNarayanJha](https://github.com/HarshNarayanJha): 6970 (28/12/2021)
+#### [@HarshNarayanJha](https://github.com/HarshNarayanJha): 6970 (28/12/2021)
 
 <img width=500 name="@HarshNarayanJha's score" src="https://img.itch.zone/aW1nLzc3NjA0ODEucG5n/original/XudXjM.png"></img>
 
