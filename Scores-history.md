@@ -10,6 +10,9 @@ This page has a record of the highest scores reached at **Diddi and the bugs**. 
 
 ### Score details
 
+<details>
+<summary>Reveal details</summary>
+
 #### [@DiddiLeija](https://github.com/DiddiLeija): 7750 (01/05/2022)
 
 <img width=500 name="@DiddiLeija's score" src="https://github.com/DiddiLeija/DiddiLeija/blob/main/diddi-and-the-bugs-score.png"></img>
@@ -42,3 +45,5 @@ This page has a record of the highest scores reached at **Diddi and the bugs**. 
 > After 6970, I tried again and again but was not able to go any higher.
 >
 > ~ @HarshNarayanJha
+
+</details>
