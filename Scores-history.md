@@ -1,5 +1,22 @@
 This page has a record of the highest scores reached at **Diddi and the bugs**. The scores are sorted from higher to lower, and separated according to the version of Diddi and the Bugs.
 
+## Version 2.x
+
+| User        | Score | Date       |
+|-------------|-------|------------|
+| @DiddiLeija | 9200  | 07/03/2022 |
+
+### Score details
+
+#### [@DiddiLeija](https://github.com/DiddiLeija): 9200
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/83621221/157104686-4f4528e0-8290-4631-9a6f-61a5eae98986.png"></img>
+
+> Something that I love from the 2.x versions is the bunch of new and hidden features, that can blast you to higher scores.
+> That simple things are the basis of my latest highest score.
+>
+> ~ @DiddiLeija
+
 ## Version 1.x
 
 | User             | Score | Date       |
