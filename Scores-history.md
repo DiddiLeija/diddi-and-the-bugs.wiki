@@ -13,7 +13,7 @@ This page has a record of the highest scores reached at **Diddi and the bugs**. 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/83621221/157104686-4f4528e0-8290-4631-9a6f-61a5eae98986.png"></img>
 
 > Something that I love from the 2.x versions is the bunch of new and hidden features, that can blast you to higher scores.
-> That simple things are the basis of my latest highest score.
+> Those simple things are the basis of my latest highest score.
 >
 > ~ @DiddiLeija
 
