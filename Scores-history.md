@@ -54,7 +54,7 @@ This page has a record of the highest scores reached at **Diddi and the bugs**. 
 
 #### [@HarshNarayanJha](https://github.com/HarshNarayanJha): 6970 (28/12/2021)
 
-<img width=500 name="@HarshNarayanJha's score" src="https://img.itch.zone/aW1nLzc3NjA0ODEucG5n/original/XudXjM.png"></img>
+<img width=500 name="@HarshNarayanJha's score" src="https://camo.githubusercontent.com/cb06de1190928fb28d827281820e2aaa0b55d9e4ce2b9875fe36718af5a25a7c/68747470733a2f2f696d672e697463682e7a6f6e652f6157316e4c7a63334e6a41304f4445756347356e2f6f726967696e616c2f587564586a4d2e706e67"></img>
 
 > After 6970, I tried again and again but was not able to go any higher.
 >
