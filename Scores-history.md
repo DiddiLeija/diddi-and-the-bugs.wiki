@@ -1,5 +1,13 @@
 This page has a record of the highest scores reached at **Diddi and the bugs**. The scores are sorted from higher to lower, and separated according to the version of Diddi and the Bugs.
 
+## Contributing to this list
+
+If you are interested in adding your score here, please reach out to us at
+[this issue on GitHub](https://github.com/DiddiLeija/diddi-and-the-bugs/issues/44). (_Note: This issue applies for the 2.x series. The GitHub issue we used for 1.x scores is [here](https://github.com/DiddiLeija/diddi-and-the-bugs/issues/14)_\).
+
+You can also share your score via our Discord server. Check out [this issue](https://github.com/DiddiLeija/diddi-and-the-bugs/issues/45)
+for details about our Discord server.
+
 ## Version 2.x
 
 | User        | Score | Date       |
