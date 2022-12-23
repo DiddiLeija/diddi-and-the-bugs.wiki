@@ -4,11 +4,28 @@ This page has a record of the highest scores reached at **Diddi and the bugs**. 
 
 If you are interested in adding your score here, please reach out to us on GitHub. The following list includes the issues we've used for each version:
 
+- [3.x series](https://github.com/DiddiLeija/diddi-and-the-bugs/issues/105)
 - [2.x series](https://github.com/DiddiLeija/diddi-and-the-bugs/issues/44)
 - [1.x series](https://github.com/DiddiLeija/diddi-and-the-bugs/issues/14)
 
 You can also share your score via our Discord server. Check out [this issue](https://github.com/DiddiLeija/diddi-and-the-bugs/issues/45)
 for details about joining.
+
+## Version 3.x
+
+| User | Score | Date |
+|---|---|---|
+| @DiddiLeija | 9050 | 23/12/2022 |
+
+### Score details
+
+#### [@DiddiLeija](https://github.com/DiddiLeija): 9050
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/83621221/209376355-33dec423-cf38-4295-9562-3b18f34f3dd5.png"></img>
+
+> Not the highest score ever, but yet a decent one :)
+> 
+> ~ @DiddiLeija
 
 ## Version 2.x
 
