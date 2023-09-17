@@ -16,6 +16,7 @@ for details about joining.
 | User | Score | Date |
 |---|---|---|
 | @DiddiLeija | 9050 | 23/12/2022 |
+| @HarshNarayanJha | 5210 | 16/09/2023 |
 
 ### Score details
 
@@ -26,6 +27,10 @@ for details about joining.
 > Not the highest score ever, but yet a decent one :)
 > 
 > ~ @DiddiLeija
+
+#### [@HarshNarayanJha](https://github.com/HarshNarayanJha): 5210
+
+<img width="500" alt="image" src="https://cdn.discordapp.com/attachments/959903120123629648/1152536832316297256/Screenshot_from_2023-09-15_15-07-56.png"></img>
 
 ## Version 2.x
 
